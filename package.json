@@ -1,0 +1,26 @@
+{
+  "name": "nextjs-bangla-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js and TypeScript starter with Bangla and English i18n, Bengali numerals, BDT currency, Dhaka dates, SEO and accessible UI.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}
